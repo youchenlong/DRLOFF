@@ -1,3 +1,5 @@
+
+
 ### Description
 Deep Reinforcement Learning-based Dependent Task Offloading with Theory of Mind
 * environment
@@ -36,7 +38,7 @@ Deep Reinforcement Learning-based Dependent Task Offloading with Theory of Mind
 ### train and run
 * train
     ```python
-    python train_tom_agent.py
+    python train_tom_agent.py  # Available alternatives: train_gat_agent.py, train_mlp_agent.py, train_gcn_agent.py
     ```
 * evaluate
     ```python
